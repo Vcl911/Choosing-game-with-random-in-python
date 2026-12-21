@@ -1,0 +1,11 @@
+import random
+
+print("welcome to a guessing game")
+print("Choose one or two")
+secreto= random.randint(1,2)
+n = int(input("Tu elección: "))
+if n==secreto:
+    print("Correct")
+else:
+        print("incorrect")
+
